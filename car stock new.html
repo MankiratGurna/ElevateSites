@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Stock</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f8;
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #ff4b2b, #ff416c);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .header p {
+      font-size: 1.2em;
+    }
+
+    /* Car Grid */
+    .car-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .car-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .car-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .car-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .car-info {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .car-info h3 {
+      margin: 10px 0;
+      font-size: 1.2em;
+      color: #333;
+    }
+
+    .car-info p {
+      margin: 0;
+      color: #777;
+      font-size: 1em;
+    }
+
+    .price {
+      margin-top: 10px;
+      font-size: 1.2em;
+      color: #ff416c;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      background: #ff416c;
+      color: white;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #ff2e63;
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <h1>🚗 Car Stock</h1>
+    <p>We Buy | We Sell | We Exchange</p>
+  </div>
+
+  <!-- Car Grid -->
+  <div class="car-container">
+    <div class="car-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwIRKLQNbv0vUTgmdKQ_jTfK7bOFzbExriZw&s" alt="Car">
+      <div class="car-info">
+        <h3>Audi A4</h3>
+        <p>Model 2021</p>
+        <div class="price">₹10 Lakh</div>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/152681/x5-exterior-right-front-three-quarter-5.jpeg?isig=0&q=80" alt="Car">
+      <div class="car-info">
+        <h3>BMW X5</h3>
+        <p>Model 2020</p>
+        <div class="price">₹25 Lakh</div>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/137767/fortuner-legender-exterior-right-front-three-quarter-3.png?isig=0&q=80" alt="Car">
+      <div class="car-info">
+        <h3>Toyota Fortuner</h3>
+        <p>Model 2019</p>
+        <div class="price">₹18 Lakh</div>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://imgd.aeplcdn.com/664x374/cw/ec/26592/Land-Rover-Range-Rover-Exterior-130450.jpg?wm=0&q=80" alt="Car">
+      <div class="car-info">
+        <h3>Range Rover</h3>
+        <p>Model 2022</p>
+        <div class="price">₹98 Lakh</div>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <img src="https://imgd.aeplcdn.com/1920x1080/n/cw/ec/19826/xf-exterior-right-front-three-quarter-2.jpeg?isig=0&q=80&q=80" alt="Car">
+      <div class="car-info">
+        <h3>Jaguar</h3>
+        <p>Model 2019</p>
+        <div class="price">₹40 Lakh</div>
+        <a href="#" class="btn">View Details</a>
+      </div>
+    </div>
+
+    <!-- Add more cars similarly -->
+  </div>
+</body>
+</html>

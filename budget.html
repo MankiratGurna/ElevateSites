@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.filter-cont{
+    margin: auto;
+    width: 500px;
+    padding: 20px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0, 0,0,0.1);
+} 
+.filter-cont h3{
+    margin-bottom: 20px;
+}
+/* .slider-cont{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+} */
+.range-slider{
+    width: 100%;
+}
+.value-inputs{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.value-inputs input{
+    font-weight: bold;
+}
+.apply-btn{
+    background-color: red;
+    color: aliceblue;
+    
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+}
+.rnge{
+    display: flex;
+    gap:430px
+}
+
+
+</style>
+<body>
+    <div class="filter-cont">
+        <h3>Budget</h3>
+
+        <!--range slider-->
+        <div class="slider-cont">
+            <input type="range" min="2" max="100" value="16" class="range-slider" id="budgetrange">
+
+        </div>
+        <div class="rnge">
+            <h5>2 lakh</h5>
+            <h5>1 cr</h5>
+        </div>
+    <!--numeric input-->
+
+    <div class="value-inputs">
+        <input type="number" id="minbudget" value="2">
+        <samp>Lakh  </samp>
+        <h5><i>TO</i></h5>
+        <input type="number" id="maxbudget" value="16">
+        <samp>  Lakh</samp>
+    </div>
+    <button class="apply-btn">Aplly Changes</button>
+    </div>
+</body>
+</html>

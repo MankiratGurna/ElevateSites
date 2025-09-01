@@ -1,0 +1,70 @@
+*{
+    background-color:rgb(247, 246, 245);
+}
+.upper-container{
+    align-items: center;
+    display: flex;
+    
+    gap: 40px;
+}
+#logo{
+    width: 100px;
+    border-radius: 100px;
+}
+
+#option:hover{
+    background-color:rgb(206, 205, 239) ;   
+}
+#name{
+    width: 800px;
+    font-size: 20px;
+    border-radius:30px ;
+    padding: 7px;
+    background-color: rgb(178, 247, 247);
+}
+.images{
+    display: flex;
+    padding-top: 40px;
+    gap: 50px;
+    
+}
+#first{
+    width: 100px;
+    height: 100px;
+}
+#sec{
+    width: 100px;
+    height: 100px;
+}
+.def{
+    display: flex;
+    gap: 50px;
+    
+}
+
+.design{
+    background-image: url(https://static.investindia.gov.in/s3fs-public/2023-06/1.jpg);
+   width: 400px;
+   height: 800px;
+   border: 2px solid #333;
+   
+}
+.design:hover{
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
